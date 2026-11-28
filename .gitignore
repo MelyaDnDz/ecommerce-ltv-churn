@@ -1,0 +1,25 @@
+# Raw and processed datasets (too large / generated locally)
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.zip
+data/processed/*.csv
+data/processed/*.parquet
+
+# Jupyter & Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Environments
+.venv/
+venv/
+env/
+
+# IDE & OS
+.idea/
+.vscode/
+cache/
+.DS_Store
+Thumbs.db
